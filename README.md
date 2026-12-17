@@ -10,6 +10,6 @@
 Each activity has its own folder containing the required files and explanations.
 
 ## Details
-- Name : PALADO
+- Name : IRA CLARK PALADO
 - Section : BSCA 182
 - Course Code : C
